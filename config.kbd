@@ -1,0 +1,14 @@
+(defsrc
+  caps
+  Home
+)
+
+(defalias
+  escctrl (tap-hold 100 100 esc MetaLeft)
+  capshome (tap-hold 100 100 caps Home)
+)
+
+(deflayer base
+  @escctrl
+  @capshome
+)
